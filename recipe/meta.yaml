@@ -1,5 +1,5 @@
 {% set name = "thriftpy2" %}
-{% set version = "0.7.2" %}
+{% set version = "0.7.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 201417d315f1a40819f99e208a0726600bdd9034c35ebd885a566ceae7359e9c
+  sha256: 62d3e5abce516e388f8cf564e70b06b699220103d06244affae1cfaa6ca20fea
 
 build:
   number: 0
