@@ -10,7 +10,7 @@ source:
   sha256: 62d3e5abce516e388f8cf564e70b06b699220103d06244affae1cfaa6ca20fea
 
 build:
-  number: 0
+  number: 1
   script: '{{ PYTHON }} -m pip install . --no-deps --ignore-installed -vv '
 
 requirements:
